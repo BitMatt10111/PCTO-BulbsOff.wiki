@@ -16,7 +16,4 @@ This video game is supposed to be an innovative and fun way to help people with 
 
 ***
 
-
-***
-
 Thanks to this experience we were able to learn several new skills in the field of programming and work. This project also helped us to improve the dynamics of group work and to discuss certain topics that we did not give importance or attention to. In addition, with the collaboration of FISM, we could see how our work as programmers could open up further job perspectives in the field of care and rehabilitation of people with illnesses.
