@@ -1,5 +1,3 @@
-# Team
-
 Nome Alunno | Ruolo                                   
 | - | - |
 | Giraudo Michele | Programmer
