@@ -1,5 +1,3 @@
-# Rehab Adventure
-
 Our video game is a classic 2D platform game in which the main character must advance through the levels by defeating enemies and overcoming obstacles. During the course of the game, the player is guided through missions using openCV to do rehabilitation exercises for Multiple Sclerosis. For example, in the first mission the player is asked to indicate a button corresponding to a symbol (e.g., blue button every time a blue target appears) with the greatest precision and as fast as possible, in order to enhance cognitive functions.
 
 Thanks to videoconferences with IIT and WonderTech, we were able to learn how to structure the creation of a video game step by step and the different roles and tasks that make up a development team. Furthermore, through the expert Jessica Podda we learned how to implement strengthening exercises for people with MS in our project.
