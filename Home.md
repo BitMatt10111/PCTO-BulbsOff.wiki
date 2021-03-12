@@ -11,13 +11,13 @@ Thanks to videoconferences with IIT and WonderTech, we were able to learn how to
 ***
 
 As you progress into the main game, the player must advance through the level, at the end of which there will be a mission (rehabilitation activity) to complete in order to reach the next level and access the next ones. Along the way through the various levels, the player could also have to kill enemies that hinder by clicking on the left mouse button. To pass the first mission the player will have to associate the symbols that appear in the centre of the screen to the respective buttons. Give the symbol-key association command the player will just have to point to the correct button placed in the corners of the screen. Once the first task has been completed, the next level can be reached (work in progress).
+This video game is supposed to be an innovative and fun way to help people with multiple sclerosis by making them do exercises and to enhance their upper limb skills and cognitive functions by doing movements designed by theFondazione ItalianaSclerosiMultipla (FISM).
 
-<img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/logo%20n%20images/img4.png" width="256">
-<img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/logo%20n%20images/img5.png" width="256">
+<img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/logo%20n%20images/img4.png" width="400">
+<img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/logo%20n%20images/img5.png" width="400">
 
 ***
 
-This video game is supposed to be an innovative and fun way to help people with multiple sclerosis by making them do exercises and to enhance their upper limb skills and cognitive functions by doing movements designed by theFondazione ItalianaSclerosiMultipla (FISM).
 Our team is composed by Matteo Lamberti and Michele Giraudo who, during these two weeks, of the programming part of the videogame using Unity3D and C#. Moreover Davide Moldoveanu, besides helping the team of programmers in the writing of the script code, has also designed the level structure for the evolution of the game. Finally, Mattia Obertino was in charge of creating the visual concept necessary to communicate ideas that stimulate and inform the player about the game development. Together with Simone Restagno, he contributed to the creation of all the game graphic elements, which were drawn using special software such as Pixilart.com and Photoshop.
 
 <img src="https://cdn.pixil.digital/public/share/share-image-2.png" width="256">
