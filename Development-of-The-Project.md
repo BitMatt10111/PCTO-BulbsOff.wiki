@@ -1,5 +1,3 @@
-# Development of The Project
-
 * Team formation, role allocation and technology selection
 * Learning new skills
 * Game design
