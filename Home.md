@@ -16,8 +16,6 @@ This video game is supposed to be an innovative and fun way to help people with 
 <img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/logo%20n%20images/img4.png" width="400">
 <img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/logo%20n%20images/img5.png" width="400">
 
-***
-
 Nome Alunno | Ruolo                                   
 | - | - |
 | Giraudo Michele | Programmer
