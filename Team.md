@@ -10,5 +10,5 @@ Our team is composed by Matteo Lamberti and Michele Giraudo who, during these tw
 
 <img src="https://cdn.pixil.digital/public/share/share-image-2.png" width="256">
 <img src="https://cdn.pixabay.com/photo/2015/11/27/10/55/photoshop-1065296_1280.jpg" width="156">
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Official_unity_logo.png" width="256">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png" width="156">
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Official_unity_logo.png" width="256">
