@@ -1,1 +1,0 @@
-<img src="https://github.com/BitMatt10111/PCTO-BulbsOff/blob/main/Logo%20e%20Immagini%20del%20Gioco/Icon.png" width="256">
